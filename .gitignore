@@ -1,0 +1,11 @@
+.godot/
+*.translation
+export/
+*.apk
+*.aab
+*.ipa
+.DS_Store
+*.keystore
+*.jks
+android/build/
+android/.build_version

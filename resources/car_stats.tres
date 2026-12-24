@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CarStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/car_stats.gd" id="1_stats"]
+
+[resource]
+script = ExtResource("1_stats")
+forward_speed = 520.0
+turn_speed = 2.35
+grip = 5.5
+tilt_degrees = 14.0
+tilt_follow = 12.0
+drift_mark_angle_deg = 8.0
+max_skid_lines = 12
+skid_width = 8.0
+skid_color = Color(1, 0.25, 0.85, 0.95)
+skid_fade_seconds = 1.1
