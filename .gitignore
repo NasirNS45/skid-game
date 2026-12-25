@@ -9,3 +9,5 @@ export/
 *.jks
 android/build/
 android/.build_version
+web/node_modules/
+web/dist/
